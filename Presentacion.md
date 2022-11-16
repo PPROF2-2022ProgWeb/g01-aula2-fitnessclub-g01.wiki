@@ -106,3 +106,133 @@ SpringSeciruty | Es una librería de Spring, trata de agrupar toda las funciones
 <!--EndFragment-->
 </body>
 </html>
+
+### Referencias
+<html>
+<head>
+<!--
+br
+{
+mso-data-placement:same-cell;
+}
+table
+{
+mso-displayed-decimal-separator:"\.";
+mso-displayed-thousand-separator:"\, ";
+}
+tr
+{
+mso-height-source:auto;
+mso-ruby-visibility:none;
+}
+td
+{
+border:.5pt solid windowtext;
+}
+.NormalTable{cellspacing:0;cellpadding:10;border-collapse:collapse;mso-table-layout-alt:fixed;border:none; mso-border-alt:solid windowtext .75pt;mso-padding-alt:0cm 5.4pt 0cm 5.4pt; mso-border-insideh:.75pt solid windowtext;mso-border-insidev:.75pt solid windowtext}
+.fontstyle0
+{
+	font-family:TimesNewRomanPSMT;
+	font-size:11pt;
+	font-style:normal;
+	font-weight:normal;
+	color:rgb(0,0,0);
+}
+.fontstyle1
+{
+	font-size:12pt;
+	font-style:normal;
+	font-weight:normal;
+	color:rgb(0,0,0);
+}
+-->
+</head><body>
+<!--StartFragment-->
+
+
+Título del Documento | Referencia
+-- | --
+Standard IEEE 830 -1998 IEEE
+
+ 
+<br style=" font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; ">
+<!--EndFragment-->
+</body>
+</html>
+
+### DESCRIPCIÓN GENERAL
+## Perspectiva del producto
+El sistema FitnessClub será un producto diseñado para trabajar en entornos WEB, lo que permitirá su
+utilización de forma rápida y eficaz, además proporcionará al cliente el beneficio de llevar a cabo la
+coordinación y gestión de los turnos, mientras que al usuario final le facilitara visibilizar los turnos
+disponibles, realizar su reserva, modificación y cancelación de los mismos
+
+### Características de los usuarios
+<html>
+<head>
+<!--
+br
+{
+mso-data-placement:same-cell;
+}
+table
+{
+mso-displayed-decimal-separator:"\.";
+mso-displayed-thousand-separator:"\, ";
+}
+tr
+{
+mso-height-source:auto;
+mso-ruby-visibility:none;
+}
+td
+{
+border:.5pt solid windowtext;
+}
+.NormalTable{cellspacing:0;cellpadding:10;border-collapse:collapse;mso-table-layout-alt:fixed;border:none; mso-border-alt:solid windowtext .75pt;mso-padding-alt:0cm 5.4pt 0cm 5.4pt; mso-border-insideh:.75pt solid windowtext;mso-border-insidev:.75pt solid windowtext}
+.fontstyle0
+{
+	font-family:TimesNewRomanPS-BoldMT;
+	font-size:10pt;
+	font-style:normal;
+	font-weight:bold;
+	color:rgb(0,0,0);
+}
+.fontstyle1
+{
+	font-size:12pt;
+	font-style:normal;
+	font-weight:normal;
+	color:rgb(0,0,0);
+}
+.fontstyle2
+{
+	font-family:TimesNewRomanPSMT;
+	font-size:10pt;
+	font-style:normal;
+	font-weight:normal;
+	color:rgb(0,0,0);
+}
+.fontstyle3
+{
+	font-family:SymbolMT;
+	font-size:10pt;
+	font-style:normal;
+	font-weight:normal;
+	color:rgb(0,0,0);
+}
+-->
+</head><body>
+<!--StartFragment-->
+
+
+Tipo de usuario | Administrador
+-- | --
+Formación | Manejo de herramientas informáticas
+Actividades | Observa e indaga información de todos sus clientes registrados. Este sistema lepermitirá regular la capacidad de personas que asistan al gimnasio en un mismohorario, para brindar un mejor servicio y disponibilidad de máquinas para serutilizadas.
+
+ 
+<br style=" font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; ">
+<!--EndFragment-->
+</body>
+</html>
