@@ -28,3 +28,5 @@
 * Postman
 
 # Herramientas para repositorio:
+* Git
+* GitHub
