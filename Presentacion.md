@@ -23,7 +23,7 @@ cancelar los turnos.
 
 ### Definiciones, acrónimos y abreviaturas
 <html>
-<head><style>
+<head>
 <!--
 br
 {
@@ -76,7 +76,7 @@ border:.5pt solid windowtext;
 	color:rgb(0,0,0);
 }
 -->
-</style></head><body>
+</head><body>
 <!--StartFragment-->
 
 
