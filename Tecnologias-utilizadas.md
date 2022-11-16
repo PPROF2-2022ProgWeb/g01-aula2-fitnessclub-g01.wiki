@@ -30,3 +30,8 @@
 # Herramientas para repositorio:
 * Git
 * GitHub
+
+# Comunicación:
+* Whatsapp
+* Drive
+* Google meet
