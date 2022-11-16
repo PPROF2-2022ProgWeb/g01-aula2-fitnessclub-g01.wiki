@@ -296,3 +296,15 @@ Actividades | Observa información, los turnos disponibles, eligiendo de acuerdo
 <!--EndFragment-->
 </body>
 </html>
+
+### Restricciones
+● El uso del software requiere de conexión a internet.
+● Interfaces de usuario Intuitivas.
+● Funcional en los navegadores más comunes.
+● Debe ser construida como una aplicación cliente-servidor.
+● Debe usarse HTML, CSS y Javascript en el front-end.
+● Debe usarse Java en el Back-end.
+● La comunicación entre cliente y servidor deberá establecerse a través de
+protocolos HTTP.
+● El aplicativo debe contar con un sistema de validación de sesión.
+
