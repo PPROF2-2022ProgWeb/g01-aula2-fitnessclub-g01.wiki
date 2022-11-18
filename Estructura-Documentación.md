@@ -1,5 +1,5 @@
 ### Diagrama de clases
-![image](https://user-images.githubusercontent.com/91704880/202154217-8bd9fae8-84bc-4aff-bae1-d90fcef01331.png)
+![image](https://user-images.githubusercontent.com/91704880/202590418-9e80b6a2-ff13-4b9d-8eea-40492c8c1b11.png)
 
 
 ### Casos de uso
