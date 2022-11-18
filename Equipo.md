@@ -266,7 +266,7 @@ Nombre | GASTÓN ARIEL MARTINO
 -- | --
 Rol | Quality & Analytics
 Categoría Profesional | JR Full Stack
-Responsabilidad | Functional Analyst
+Responsabilidad | Functional Analyst - Documentación. 
 Información de contacto | gastonmartino2013@gmail.com
 
  
